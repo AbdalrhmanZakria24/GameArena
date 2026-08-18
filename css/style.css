@@ -1,0 +1,848 @@
+:root {
+  --text-lime: #c6ff1a;
+}
+/* =============================================== NAVBARRR =============================================== */
+.navbar {
+  border-bottom: 1px solid #1e2939;
+  background-color: #0b0e13;
+ 
+}
+.active {
+  color: var(--text-lime) !important; 
+}
+
+body {
+  font-family: "Chakra Petch", sans-serif;
+  background-color: #0b0e13;
+}
+.text-lime {
+  color: var(--text-lime);
+}
+.nav-link:hover {
+  color: #c6ff1a;
+}
+.sign-btn {
+  background-color: var(--text-lime);
+  border-radius: 8px;
+}
+.sign-btn:hover {
+  background-color: #a4ce1a;
+}
+.colorwhite {
+  color: white;
+}
+.notification:hover {
+  color: var(--text-lime);
+}
+.message:hover {
+  color: var(--text-lime);
+}
+/* =============================================== HERO-SECTION =============================================== */
+.hero-section {
+  background-image: url("../images/hero-bg.jpg");
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  position: relative;
+  height: 100vh;
+}
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+}
+.hero-section > .container {
+  position: relative;
+  z-index: 2;
+}
+.hero-title {
+  font-family: "Days One", sans-serif;
+  font-size: 3.7rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+.hero-p {
+  font-size: 1rem;
+  color: #d1d0d0;
+}
+.hero-btn-fill {
+  background-color: var(--text-lime);
+  color: black;
+  padding: 15px 30px;
+  font-weight: 700;
+  border-radius: 10px;
+}
+.hero-btn-fill:hover {
+  background-color: #a4ce1a;
+  color: black;
+}
+.hero-btn-outline {
+  background: transparent;
+  border: 2px solid var(--text-lime);
+  padding: 15px 30px;
+  font-weight: 700;
+  border-radius: 10px;
+  color: var(--text-lime);
+}
+.hero-btn-outline:hover {
+  background-color: var(--text-lime);
+  color: black;
+}
+.hero-img-wrapper {
+  padding: 4px;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #c6ff1a, #00f6ff);
+  margin: 100px;
+}
+.hero-img-wrapper img {
+  width: 100%;
+  height: 450px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+.hero-card {
+  background-color: #0b0e13;
+  border: 2px solid #364153;
+  border-radius: 8px;
+  bottom: 70px;
+  left: 80px;
+  padding: 2px 4px;
+}
+.hero-card-icon i {
+  font-size: 1.1rem;
+}
+/* =============================================== OUUURR GAAMMESS SECTIONNN =============================================== */
+.ga-subtitle {
+  color: var(--text-lime);
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+  padding-top: 1.25rem;
+  position: relative;
+}
+.ga-title {
+  font-family: "Days One", sans-serif;
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-top: 0.2rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+.ga-game-card {
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+.ga-game-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+.ga-ourgames-controls {
+  margin-top: 20px;
+}
+.ga-arrow-btn {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: transparent;
+  border: 2px solid #364153;
+  font-size: 1.2rem;
+  color: rgb(181, 177, 177);
+  transition: all 0.3s;
+}
+.ga-arrow-btn:hover {
+  color: var(--text-lime);
+  border-color: var(--text-lime);
+}
+.ga-cta-btn {
+  margin-left: 8px;
+  background: transparent;
+  color: var(--text-lime);
+  border: 2px solid var(--text-lime);
+  padding: 20px 30px;
+  border-radius: 8px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  transition: all 0.1s;
+}
+.ga-cta-btn:hover {
+  background: var(--text-lime);
+  color: #000;
+}
+.ga-subtitle::before,
+.ga-subtitle::after {
+  content: "";
+  position: absolute;
+  width: 70px;
+  height: 3px;
+  opacity: 1;
+  margin-top: 10px;
+}
+.ga-subtitle::before {
+  left: 510px;
+  background: linear-gradient(to right, transparent, var(--text-lime));
+}
+.ga-subtitle::after {
+  right: 510px;
+  background: linear-gradient(to left, transparent, var(--text-lime));
+}
+.ga-game-card {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+.ga-game-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  transition: all 0.5s ease;
+}
+.ga-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(163, 230, 53, 0.3);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  opacity: 0;
+  transition: all 0.3s ease-in-out;
+}
+.ga-badges {
+  display: flex;
+  gap: 10px;
+}
+.ga-badge {
+  background-color: rgba(32, 31, 31, 0.385);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.ga-badge i {
+  color: var(--text-lime);
+}
+.our-title {
+  color: #0b0e13;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+.ga-game-card:hover .ga-overlay {
+  opacity: 1;
+  border: 3px solid #cbfe1c;
+  border-radius: 24px;
+  box-shadow: 0px -33px 38px -10px rgba(203, 254, 28, 0.88) inset;
+}
+.ga-game-card:hover .ga-game-img {
+  transform: scale(1.1);
+}
+/* =============================================== WHAT WE DOOOOOO SECTIONNN =============================================== */
+.whatwedo {
+  margin-top: 50px;
+}
+.ga-subtitlee {
+  color: var(--text-lime);
+  font-weight: 700;
+  padding-top: 50px;
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+}
+.ga-subtitlee::before,
+.ga-subtitlee::after {
+  content: "";
+  position: absolute;
+  width: 70px;
+  height: 3px;
+  opacity: 1;
+  margin-top: 10px;
+}
+.ga-subtitlee::before {
+  left: 620px;
+  background: linear-gradient(to right, transparent, var(--text-lime));
+}
+.ga-subtitlee::after {
+  right: 620px;
+  background: linear-gradient(to left, transparent, var(--text-lime));
+}
+.ga-subtitle2 {
+  font-size: 3rem;
+  margin-top: -15px;
+}
+.ga-wwd-card {
+  background: #1a1a1a;
+  padding: 40px 20px;
+  border: 1px solid #1e2939;
+  border-radius: 18px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transition: all 0.15s ease;
+  position: relative;
+  overflow: hidden;
+}
+.ga-wwd-card::before {
+  content: "";
+  position: absolute;
+  top: -40px;
+  left: -40px;
+  width: 0;
+  height: 0;
+  border-top: 30px solid var(--text-lime);
+  border-right: 30px solid transparent;
+  opacity: 0;
+  transition: 0.2s ease;
+  margin: 20px;
+}
+.ga-wwd-card::after {
+  content: "";
+  position: absolute;
+  bottom: -40px;
+  right: -40px;
+  width: 0;
+  height: 0;
+  border-bottom: 30px solid var(--text-lime);
+  border-left: 30px solid transparent;
+  opacity: 0;
+  transition: 0.2s ease;
+  margin: 20px;
+}
+.ga-wwd-card:hover::before {
+  top: 0;
+  left: 0;
+  opacity: 1;
+}
+.ga-wwd-card:hover::after {
+  bottom: 0;
+  right: 0;
+  opacity: 1;
+}
+.ga-wwd-card:hover {
+  border: 1px solid var(--text-lime);
+}
+.ga-wwd-card:hover .ga-wwd-icon {
+  background-color: var(--text-lime);
+  color: #0b0e13;
+}
+.ga-wwd-icon {
+  color: var(--text-lime);
+  font-size: 1.5rem;
+  background-color: #1e2939;
+  padding: 20px 30px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 18px;
+  transition: all 0.15s ease;
+}
+.ga-wwd-title {
+  font-family: "Days One", sans-serif;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.ga-wwd-image-card {
+  padding: 0;
+  overflow: hidden;
+  border: none;
+}
+.ga-wwd-img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 18px;
+}
+.glow-wrapper {
+  position: relative;
+  padding-top: 65px;
+}
+/* LINNEE */
+.glow-wrapper::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 10px;
+  width: 60%;
+  width: 600px;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    #171c0e 0%,
+    rgba(209, 255, 35, 0.95) 45%,
+    rgba(209, 255, 35, 0.95) 55%,
+    #171c0e 100%
+  );
+  opacity: 1;
+  z-index: 1;
+}
+/* CRICLE GLOWING */
+.glow-wrapper::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 100px;
+  width: 100%;
+  height: 170px;
+  background: radial-gradient(
+    circle at center,
+    rgba(209, 255, 35, 0.28) 0%,
+    rgba(181, 227, 13, 0.818) 25%,
+    rgba(207, 255, 35, 0.597) 45%,
+    rgba(14, 15, 16, 0.02) 70%,
+    transparent 100%
+  );
+  filter: blur(60px);
+  opacity: 1;
+  z-index: 0;
+}
+.logos-row {
+  padding: 7px 0;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  justify-content: center;
+  z-index: 10;
+  display: block;
+}
+.logos-track {
+  display: flex;
+  gap: 15px;
+  white-space: nowrap;
+  min-width: 200%;
+}
+.track-left {
+  animation: slideLeft 40s linear infinite;
+}
+.track-right {
+  animation: slideRight 40s linear infinite;
+}
+.logo {
+  flex: 0 0 auto;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo img {
+  width: 95%;
+  height: 95%;
+  object-fit: contain;
+  border-radius: 10px;
+}
+@keyframes slideLeft {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+@keyframes slideRight {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+/* =============================================== OOOUUUURR TEEAAAAMMM SECTIONNN =============================================== */
+.ourteam {
+  margin-top: 4.4rem;
+  padding: 100px;
+}
+.ot-kick {
+  color: var(--text-lime);
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+  padding-top: 1.25rem;
+  position: relative;
+}
+.ot-kick::before,
+.ot-kick::after {
+  content: "";
+  position: absolute;
+  width: 70px;
+  height: 3px;
+  opacity: 1;
+  margin-top: 10px;
+}
+.ot-kick::before {
+  left: 100px;
+  background: linear-gradient(to left, transparent, var(--text-lime));
+}
+.ot-kick::after {
+  right: 100px;
+  background: linear-gradient(to right, transparent, var(--text-lime));
+}
+.ot-title {
+  font-family: "Days One", sans-serif;
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-top: 0.7rem;
+  margin-bottom: 0.5rem;
+}
+.ot-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  align-items: stretch;
+  padding: 20px;
+}
+/* ===== CARDSSSSSSSSSSS ===== */
+.ot-card {
+  width: 100%;
+  max-width: 320px;
+  height: 320px;
+  border-radius: 18px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+.ot-card::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.045);
+  border-radius: 4px;
+  transition: top 0.3s ease;
+  z-index: 20;
+}
+.ot-card:hover::after {
+  top: 0;
+}
+.ot-card:hover .ot-role {
+  color: var(--text-lime);
+}
+.ot-card:hover .ot-side-badge {
+  color: var(--text-lime);
+}
+.ot-card-media {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.ot-card-media::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 50%;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.58) 100%
+  );
+}
+.ot-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1) contrast(0.95) brightness(0.9);
+  object-position: center;
+  transform-origin: center;
+  transition: all 0.3s;
+}
+.ot-card:hover .ot-card-media img {
+  filter: none;
+}
+.ot-card-body {
+  position: absolute;
+  left: 18px;
+  bottom: 20px;
+  z-index: 3;
+  color: #ffffff;
+}
+.ot-name {
+  font-family: "Days One", sans-serif;
+  font-size: 1.18rem;
+  line-height: 1.39;
+  font-weight: 800;
+}
+.ot-role {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.781);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.ot-mini {
+  font-size: 0.78rem;
+  margin-top: 0;
+  font-weight: 500;
+}
+.ot-side-badge {
+  position: absolute;
+  right: -10px;
+  top: 230px;
+  transform: rotate(90deg);
+  z-index: 4;
+  font-weight: bold;
+  color: rgba(255, 255, 255, 0.681);
+  font-size: 1.125rem;
+
+  padding: 8px 22px;
+  border-radius: 10px;
+}
+/* ==============================================CONTAAACCTTT USSSS SECTIONNN =============================================== */
+.contact {
+  background-color: #101623;
+  margin-top: 2.5rem;
+  padding-top: 5.625rem;
+}
+.contact .container {
+  padding-bottom: 4.375rem;
+}
+.cs-kicker {
+  color: var(--text-lime);
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: 1rem;
+  padding-top: 1.25rem;
+  position: relative;
+}
+.cs-kicker::before,
+.cs-kicker::after {
+  content: "";
+  position: absolute;
+  width: 70px;
+  height: 3px;
+  opacity: 1;
+  margin-top: 10px;
+}
+.cs-kicker::before {
+  left: 130px;
+  background: linear-gradient(to left, transparent, var(--text-lime));
+}
+.cs-kicker::after {
+  right: 130px;
+  background: linear-gradient(to right, transparent, var(--text-lime));
+}
+.cs-title {
+  font-family: "Days One", sans-serif;
+  font-size: 3rem;
+  font-weight: 800;
+  margin-top: 0.7rem;
+  margin-bottom: 0.5rem;
+}
+.cont {
+  margin-bottom: 50px;
+}
+/* left column cards */
+.cs-card {
+  background-color: #1e2939;
+  border-radius: 16px;
+  padding: 30px;
+  gap: 14px;
+}
+.cs-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: var(--text-lime);
+  color: black;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cs-h {
+  font-family: "Days One", sans-serif;
+}
+.join-card {
+  background: linear-gradient(90deg, #d1ff23 0%, #57e35a 100%);
+  padding: 35px;
+  border-radius: 16px;
+}
+.join-h {
+  font-family: "Days One", sans-serif;
+  font-size: 1.5rem;
+}
+.social-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  color: var(--text-lime);
+  background-color: black;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: all 0.2s;
+}
+.social-btn:hover {
+  background-color: #263b20;
+}
+/* Right columns FOORMM */
+.form-head {
+  font-family: "Days One", sans-serif;
+}
+.form-card {
+  background-color: #1e2939;
+  border-radius: 16px;
+  padding: 30px;
+}
+.form-control-dark,
+.form-select-dark {
+  background: #4a5565;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  color: #ffffff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #5b6980;
+}
+.form-control-dark:focus,
+.form-select-dark:focus,
+textarea.form-control-dark:focus {
+  background-color: #4a5565 ;
+  color: #ffffff;
+  border: 2px solid var(--text-lime) ;
+  box-shadow: none ;
+}
+.form-check-input:focus {
+  color: #ffffff;
+  border: 2px solid var(--text-lime) !important ;
+  box-shadow: none ;
+}
+
+.form-control-dark::placeholder {
+  color: #9398a1;
+  font-weight: 600;
+}
+.form-check-dark .form-check-input {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.form-check-label {
+  color: rgba(255, 255, 255, 0.7);
+}
+.form-label {
+  color: rgba(255, 255, 255, 0.732);
+  font-weight: bold;
+}
+.btn-neon {
+  background: var(--text-lime);
+  width: 00px;
+  color: #071013;
+  font-weight: 700;
+  padding: 17px 25px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+.btn-neon:hover {
+  background-color: #a8d321;
+}
+/* ==============================================FOOOOOOOOOOOTER=============================================== */
+.footer {
+  background-color: black;
+  color: rgba(255, 255, 255, 0.86);
+  padding: 56px 16px;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+.ft-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.ft-top {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr;
+}
+.ft-about .ft-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.ft-brand {
+  font-weight: 800;
+  color: var(--text-lime);
+  font-size: 1.3rem;
+}
+.ft-desc {
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 22px;
+  font-size: 1rem;
+}
+.ft-socials {
+  display: flex;
+  gap: px;
+  align-items: center;
+}
+.ft-social {
+  width: 40px;
+  color: #99a1af;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: all 0.1s;
+}
+.ft-social:hover {
+  color: var(--text-lime);
+}
+.ft-title {
+  font-family: "Days One", sans-serif;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 1.5625rem;
+  font-size: 1.3rem;
+}
+.ft-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.ft-links li {
+  margin: 10px 0;
+}
+.ft-links a {
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  transition: all 0.1s;
+}
+.ft-links a:hover {
+  color: #d1ff23;
+}
+.ft-sep {
+  border-top: 2px solid #51688e;
+  margin: 1.875rem 0;
+}
+.ft-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+.ft-copy {
+  color: rgba(255, 255, 255, 0.6);
+}
+.ft-legal {
+  display: flex;
+  gap: 20px;
+}
+.ft-legal a {
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  font-size: 0.99rem;
+}
+.ft-legal a:hover {
+  color: #d1ff23;
+}
